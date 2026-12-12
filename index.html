@@ -3,60 +3,204 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nodira — Shaxsiy Sahifa</title>
+    <title>Nodira — 2-vazifa (Elektron Kutubxona va Forma)</title>
     <style>
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        * {
             margin: 0;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: linear-gradient(135deg, #fdf2f8, #ede9fe);
-            padding: 24px;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            scroll-behavior: smooth;
         }
-
-        .profile-box {
-            background: #ffffff;
-            border-top: 6px solid #7c3aed;
-            border-radius: 18px;
-            max-width: 520px;
-            width: 100%;
-            padding: 36px 28px;
-            text-align: center;
-            box-shadow: 0 12px 28px rgba(76, 29, 149, 0.12);
-        }
-
-        .badge {
-            display: inline-block;
-            background: #f3e8ff;
-            color: #6d28d9;
-            font-size: 13px;
-            font-weight: bold;
-            padding: 6px 14px;
-            border-radius: 999px;
-            margin-bottom: 14px;
-        }
-
-        h1 {
-            margin: 6px 0;
-            color: #1e1b4b;
-            font-size: 30px;
-        }
-
-        p {
-            color: #4b5563;
+        body {
+            background-color: #f5f3ff;
+            color: #1e293b;
             line-height: 1.6;
-            margin: 10px 0;
+        }
+        header {
+            background: linear-gradient(135deg, #4338ca, #0891b2);
+            color: white;
+            padding: 55px 20px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.3rem;
+            margin-bottom: 8px;
+        }
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.95;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        nav {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            text-align: center;
+            padding: 14px 0;
+        }
+        nav a {
+            color: #334155;
+            text-decoration: none;
+            margin: 0 18px;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: #4338ca;
+        }
+        .container {
+            max-width: 920px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 14px;
+            box-shadow: 0 4px 15px rgba(67, 56, 202, 0.08);
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #312e81;
+            margin-bottom: 18px;
+            border-left: 5px solid #4338ca;
+            padding-left: 14px;
+            font-size: 1.55rem;
+        }
+        /* Ro'yxat stillari */
+        ol.features {
+            padding-left: 24px;
+        }
+        ol.features li {
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        /* Jadval stillari */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 12px 14px;
+            text-align: left;
+        }
+        th {
+            background-color: #4338ca;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+        tr:hover {
+            background-color: #e0e7ff;
+        }
+        /* Forma stillari */
+        .form-group {
+            margin-bottom: 16px;
+        }
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: #312e81;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 11px 14px;
+            border: 2px solid #c7d2fe;
+            border-radius: 8px;
+            font-size: 1rem;
+            outline: none;
+        }
+        input:focus, select:focus, textarea:focus {
+            border-color: #4338ca;
+        }
+        button {
+            background: #4338ca;
+            color: white;
+            border: none;
+            padding: 12px 26px;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        button:hover {
+            background: #3730a3;
+        }
+        .success-msg {
+            margin-top: 16px;
+            padding: 14px;
+            border-radius: 8px;
+            background-color: #cffafe;
+            color: #155e75;
+            font-weight: 600;
+            display: none;
+        }
+        footer {
+            background: #1e1b4b;
+            color: #c7d2fe;
+            text-align: center;
+            padding: 22px 20px;
+            margin-top: 40px;
         }
     </style>
 </head>
 <body>
-    <div class="profile-box">
-        <div class="badge">Bulutli texnologiyalar • 1-vazifa</div>
-        <h1>Nodira</h1>
-        <p>Salom! Men zamonaviy veb-texnologiyalar va bulutli hisoblash yo‘nalishida bilim olyapman.</p>
-        <p>Ushbu sahifa GitHub Pages orqali joylashtirilgan boshlang‘ich portfolio sahifam hisoblanadi.</p>
-    </div>
-</body>
-</html>
+
+    <header>
+        <h1>Nodira — 2-amaliy vazifa</h1>
+        <p>Web-dasturlash fanidan tartibli ro‘yxatlar, ma'lumotlar jadvali va interaktiv buyurtma formasi</p>
+    </header>
+
+    <nav>
+        <a href="#list">Bo‘limlar</a>
+        <a href="#catalog">Adabiyotlar jadvali</a>
+        <a href="#order">Buyurtma formasi</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- 1-bo'lim: Tartibli ro'yxat -->
+        <div class="card" id="list">
+            <h2>1. Elektron kutubxona imkoniyatlari (Tartibli ro‘yxat)</h2>
+            <ol class="features">
+                <li>IT va dasturlashga oid elektron adabiyotlar katalogi</li>
+                <li>Kitob muallifi, nashr yili va holati bo‘yicha jadval ko‘rinishi</li>
+                <li>Talabalar uchun onlayn kitob band qilish (buyurtma) formasi</li>
+                <li>JavaScript orqali kiritilgan ma'lumotlarni tezkor tasdiqlash</li>
+            </ol>
+        </div>
+
+        <!-- 2-bo'lim: Jadval -->
+        <div class="card" id="catalog">
+            <h2>2. O‘quv adabiyotlari jadvali</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>№</th>
+                        <th>Kitob nomi</th>
+                        <th>Muallif</th>
+                        <th>Holati</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>HTML5 va CSS3 asoslari</td>
+                        <td>Jon Duckett</td>
+                        <td>Mavjud</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>JavaScript: To‘liq qo‘llanma</td>
+                        <td>David Flanagan</td>
+                        <td>Mavjud</td>
+                    </tr>
